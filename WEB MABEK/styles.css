@@ -1,0 +1,383 @@
+/* Importar fuentes de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;500&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f5f5dc;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* Animaciones de entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounceIn {
+    0%, 20%, 40%, 60%, 80%, 100% {
+        -webkit-transition-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1.000);
+        transition-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1.000);
+    }
+    0% { opacity: 0; -webkit-transform: scale3d(.3, .3, .3); transform: scale3d(.3, .3, .3); }
+    20% { -webkit-transform: scale3d(1.1, 1.1, 1.1); transform: scale3d(1.1, 1.1, 1.1); }
+    40% { -webkit-transform: scale3d(.9, .9, .9); transform: scale3d(.9, .9, .9); }
+    60% { opacity: 1; -webkit-transform: scale3d(1.03, 1.03, 1.03); transform: scale3d(1.03, 1.03, 1.03); }
+    80% { -webkit-transform: scale3d(.97, .97, .97); transform: scale3d(.97, .97, .97); }
+    100% { opacity: 1; -webkit-transform: scale3d(1, 1, 1); transform: scale3d(1, 1, 1); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Estilos de la pantalla de bienvenida */
+.welcome-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #2c2c2c 0%, #4b3621 100%);
+    color: #f5f5dc;
+    box-shadow: inset 0 0 50px rgba(0,0,0,0.5);
+}
+
+.logo-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5em;
+    font-weight: 700;
+    margin: 0;
+    color: #fdfaf5;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.slogan {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4em;
+    font-style: italic;
+    font-weight: 400;
+    margin-top: 10px;
+    color: #d2b48c;
+    animation: fadeIn 1.2s ease-in-out 0.3s forwards;
+    opacity: 0;
+}
+
+.logo {
+    width: 220px;
+    height: auto;
+    margin: 40px 0;
+    border-radius: 50%;
+    border: 6px solid #a0522d;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    animation: bounceIn 1.5s ease-out 0.6s forwards;
+    opacity: 0;
+}
+
+.welcome-text {
+    font-size: 1.6em;
+    font-weight: 500;
+    margin-bottom: 30px;
+    color: #fdfaf5;
+    animation: fadeIn 1.2s ease-in-out 0.9s forwards;
+    opacity: 0;
+}
+
+.menu-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-btn {
+    text-decoration: none;
+    background-color: #a0522d;
+    color: #fff;
+    padding: 18px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    animation: bounceIn 1.5s ease-out forwards;
+    opacity: 0;
+}
+
+.menu-buttons .menu-btn:nth-child(1) { animation-delay: 1.2s; }
+.menu-buttons .menu-btn:nth-child(2) { animation-delay: 1.4s; }
+.menu-buttons .menu-btn:nth-child(3) { animation-delay: 1.6s; }
+.menu-buttons .menu-btn:nth-child(4) { animation-delay: 1.8s; }
+
+.menu-btn:hover {
+    background-color: #654321;
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Estilos de los botones de navegación interna */
+.category-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.nav-btn {
+    text-decoration: none;
+    background-color: #d2b48c;
+    color: #654321;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 0.95em;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-btn:hover:not(.active) {
+    background-color: #b08968;
+    color: #fdfaf5;
+    transform: translateY(-2px);
+}
+
+.nav-btn.active {
+    background-color: #a0522d;
+    color: #fff;
+    cursor: default;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Estilos de la nueva barra de navegación lateral fija */
+.side-nav {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 999;
+}
+
+.side-nav-btn {
+    width: 50px;
+    height: 50px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #a0522d;
+    font-weight: bold;
+    font-size: 0.8em;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border: 2px solid #a0522d;
+}
+
+.side-nav-btn:hover {
+    background-color: #a0522d;
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.side-nav-btn.active {
+    background-color: #a0522d;
+    color: #fff;
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.nav-label {
+    opacity: 1; /* Asegura que la etiqueta sea visible */
+    transition: opacity 0.3s ease;
+}
+
+/* Oculta los botones de navegación interna cuando se muestran los fijos */
+@media (min-width: 768px) {
+    .category-nav {
+        display: none;
+    }
+}
+@media (max-width: 767px) {
+    .side-nav {
+        display: none;
+    }
+}
+
+/* Estilos del menú principal */
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.categoria {
+    background-color: #fff;
+    padding: 30px;
+    margin-bottom: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+    opacity: 0;
+    animation: slideUp 1s ease-out forwards;
+}
+
+.categoria:nth-of-type(1) { animation-delay: 0.2s; }
+.categoria:nth-of-type(2) { animation-delay: 0.4s; }
+.categoria:nth-of-type(3) { animation-delay: 0.6s; }
+.categoria:nth-of-type(4) { animation-delay: 0.8s; }
+
+.categoria:hover {
+    transform: translateY(-8px) scale(1.005);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+h3 {
+    font-family: 'Playfair Display', serif;
+    color: #654321;
+    border-bottom: 2px solid #a0522d;
+    padding-bottom: 18px;
+    margin-top: 0;
+    font-size: 2.2em;
+    font-weight: 700;
+    text-align: center;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+h3::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -1px;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background-color: #d2b48c;
+    border-radius: 2px;
+}
+
+.sub-categoria h4 {
+    font-family: 'Playfair Display', serif;
+    color: #4b3621;
+    font-size: 1.6em;
+    border-bottom: 1px dashed #d2b48c;
+    padding-bottom: 8px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    border-bottom: 1px dashed #e0d9cc;
+    transition: background-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.item:hover {
+    background-color: #fefcf9;
+    transform: translateX(5px);
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.item p {
+    margin: 0;
+    font-size: 1.15em;
+    color: #333;
+}
+
+.precio {
+    font-weight: 700;
+    font-size: 1.3em;
+    color: #a0522d;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Estilos del Modal (Pop-up) */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-content {
+    background-color: #fdfaf5;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    animation: zoomIn 0.3s ease-out;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.close-btn {
+    color: #a0522d;
+    font-size: 30px;
+    font-weight: bold;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #654321;
+    text-decoration: none;
+}
+
+#modal-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+    color: #654321;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#modal-description {
+    font-size: 1.1em;
+    color: #333;
+    text-align: justify;
+}

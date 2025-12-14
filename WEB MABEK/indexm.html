@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Mabek Repostería Artesanal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="side-nav">
+        <a href="#reposteria" class="side-nav-btn" id="nav-reposteria">
+            <span class="nav-label">Rep.</span>
+        </a>
+        <a href="#bebidas" class="side-nav-btn" id="nav-bebidas">
+            <span class="nav-label">Beb.</span>
+        </a>
+        <a href="#paquetes" class="side-nav-btn" id="nav-paquetes">
+            <span class="nav-label">Paq.</span>
+        </a>
+        <a href="#combos" class="side-nav-btn" id="nav-combos">
+            <span class="nav-label">Com.</span>
+        </a>
+    </div>
+
+    <section id="welcome" class="welcome-container">
+        <h1 class="logo-title">Mabek</h1>
+        <p class="slogan">Sabor artesanal hecho con pasión</p>
+        
+        <img src="logo.png" alt="Mabek Repostería Artesanal Logo" class="logo">
+        
+        <p class="welcome-text">¡Bienvenid@s! Por favor, escoja una opción.</p>
+        
+        <div class="menu-buttons">
+            <a href="#reposteria" class="menu-btn bounce-in">Repostería</a>
+            <a href="#bebidas" class="menu-btn bounce-in">Bebidas</a>
+            <a href="#paquetes" class="menu-btn bounce-in">Paquetes</a>
+            <a href="#combos" class="menu-btn bounce-in">Combos</a>
+        </div>
+    </section>
+
+    <main>
+        
+        <section class="categoria slide-up" id="reposteria">
+            <div class="category-nav">
+                <a href="#reposteria" class="nav-btn active">Repostería</a>
+                <a href="#bebidas" class="nav-btn">Bebidas</a>
+                <a href="#paquetes" class="nav-btn">Paquetes</a>
+                <a href="#combos" class="nav-btn">Combos</a>
+            </div>
+            <h3>Repostería</h3>
+            <div class="item" data-name="Rol clásico" data-desc="Nuestro famoso rol de canela, horneado a la perfección, cubierto con un glaseado cremoso. ¡Simplemente irresistible!">
+                <p>Rol clásico</p>
+                <span class="precio">$70</span>
+            </div>
+            <div class="item" data-name="Rol de Nutella" data-desc="Un delicioso rol de canela relleno de Nutella, una explosión de sabor para los amantes del chocolate y la avellana.">
+                <p>Rol de Nutella</p>
+                <span class="precio">$85</span>
+            </div>
+            <div class="item" data-name="Rol salado" data-desc="Una innovadora combinación de dulce y salado en nuestro rol, ideal para experimentar nuevos sabores.">
+                <p>Rol salado</p>
+                <span class="precio">$85</span>
+            </div>
+            <div class="item" data-name="Galleta chispas de chocolate" data-desc="La clásica galleta suave y masticable, cargada de generosas chispas de chocolate. El acompañamiento perfecto.">
+                <p>Galleta chispas de chocolate</p>
+                <span class="precio">$60</span>
+            </div>
+            <div class="item" data-name="Galleta con arándanos" data-desc="Galleta con arándanos frescos, un toque de acidez para equilibrar el dulzor.">
+                <p>Galleta con arándanos</p>
+                <span class="precio">$60</span>
+            </div>
+            <div class="item" data-name="Galleta con nuez" data-desc="Galleta crujiente con trozos de nuez, un clásico reconfortante y lleno de sabor.">
+                <p>Galleta con nuez</p>
+                <span class="precio">$60</span>
+            </div>
+            <div class="item" data-name="Rol con topping" data-desc="Personaliza tu rol clásico con tu topping favorito: chocolate, caramelo o mazapán.">
+                <p>Rol con topping</p>
+                <span class="precio">$85</span>
+            </div>
+            <div class="item" data-name="Galleta de vainilla con nuez" data-desc="Delicada galleta de vainilla con crujientes trozos de nuez.">
+                <p>Galleta de vainilla con nuez</p>
+                <span class="precio">$60</span>
+            </div>
+            <div class="item" data-name="Galleta de vainilla con arándanos" data-desc="Suave galleta de vainilla con un toque frutal de arándanos.">
+                <p>Galleta de vainilla con arándanos</p>
+                <span class="precio">$60</span>
+            </div>
+            <div class="item" data-name="Galleta de vainilla con chispas de chocolate" data-desc="Una galleta simple pero deliciosa de vainilla con chispas de chocolate.">
+                <p>Galleta de vainilla con chispas de chocolate</p>
+                <span class="precio">$60</span>
+            </div>
+            <div class="item" data-name="Payleta" data-desc="La combinación perfecta entre un cheescake y una paleta, suave por dentro y cremoso por fuera.">
+                <p>Payleta</p>
+                <span class="precio">$75</span>
+            </div>
+            <div class="item" data-name="Frosting/Topping extra" data-desc="Añade un extra de tu frosting o topping favorito a cualquier postre.">
+                <p>Frosting/Topping extra</p>
+                <span class="precio">$20</span>
+            </div>
+        </section>
+
+        <section class="categoria slide-up" id="bebidas">
+            <div class="category-nav">
+                <a href="#reposteria" class="nav-btn">Repostería</a>
+                <a href="#bebidas" class="nav-btn active">Bebidas</a>
+                <a href="#paquetes" class="nav-btn">Paquetes</a>
+                <a href="#combos" class="nav-btn">Combos</a>
+            </div>
+            <h3>Bebidas</h3>
+            <div class="sub-categoria">
+                <h4>Calientes</h4>
+                <div class="item" data-name="Café americano 12 oz" data-desc="Nuestro café americano tradicional, de grano selecto y preparación artesanal.">
+                    <p>Café americano 12 oz</p>
+                    <span class="precio">$45</span>
+                </div>
+                <div class="item" data-name="Latte 12 oz" data-desc="Un clásico cremoso con la cantidad perfecta de leche vaporizada y un shot de espresso.">
+                    <p>Latte 12 oz</p>
+                    <span class="precio">$60</span>
+                </div>
+                <div class="item" data-name="Cappuccino 12 oz" data-desc="Cappuccino tradicional con espresso, leche vaporizada y una generosa capa de espuma.">
+                    <p>Cappuccino 12 oz</p>
+                    <span class="precio">$60</span>
+                </div>
+                <div class="item" data-name="Chocolate Caliente 12 oz" data-desc="Delicioso chocolate caliente, el consuelo perfecto para cualquier momento.">
+                    <p>Chocolate Caliente 12 oz</p>
+                    <span class="precio">$65</span>
+                </div>
+                <div class="item" data-name="Espresso 12 oz" data-desc="El alma del café, un shot concentrado de nuestro mejor grano.">
+                    <p>Espresso 12 oz</p>
+                    <span class="precio">$45</span>
+                </div>
+                <div class="item" data-name="Chai 12 oz" data-desc="Una mezcla aromática de té negro con especias, servido caliente.">
+                    <p>Chai 12 oz</p>
+                    <span class="precio">$60</span>
+                </div>
+                <div class="item" data-name="Caramel Latte 12 oz" data-desc="Nuestro Latte con un toque dulce de caramelo.">
+                    <p>Caramel Latte 12 oz</p>
+                    <span class="precio">$65</span>
+                </div>
+                <div class="item" data-name="Mocha 12 oz" data-desc="Combinación perfecta de chocolate, espresso y leche.">
+                    <p>Mocha 12 oz</p>
+                    <span class="precio">$65</span>
+                </div>
+                <div class="item" data-name="Machiato 12 oz" data-desc="Espresso 'manchado' con una pequeña cantidad de leche espumada.">
+                    <p>Machiato 12 oz</p>
+                    <span class="precio">$65</span>
+                </div>
+                <div class="item" data-name="Mazapan Caliente 12 oz" data-desc="Una bebida única y dulce con sabor a mazapán.">
+                    <p>Mazapan Caliente 12 oz</p>
+                    <span class="precio">$65</span>
+                </div>
+                <div class="item" data-name="Espresso 16 oz" data-desc="El alma del café, un shot concentrado de nuestro mejor grano.">
+                    <p>Espresso 16 oz</p>
+                    <span class="precio">$55</span>
+                </div>
+                <div class="item" data-name="Chai 16 oz" data-desc="Una mezcla aromática de té negro con especias, servido caliente.">
+                    <p>Chai 16 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Café americano 16 oz" data-desc="Nuestro café americano tradicional, de grano selecto y preparación artesanal.">
+                    <p>Café americano 16 oz</p>
+                    <span class="precio">$55</span>
+                </div>
+                <div class="item" data-name="Latte 16 oz" data-desc="Un clásico cremoso con la cantidad perfecta de leche vaporizada y un shot de espresso.">
+                    <p>Latte 16 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Cappuccino 16 oz" data-desc="Cappuccino tradicional con espresso, leche vaporizada y una generosa capa de espuma.">
+                    <p>Cappuccino 16 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Caramel latte 16 oz" data-desc="Nuestro Latte con un toque dulce de caramelo.">
+                    <p>Caramel latte 16 oz</p>
+                    <span class="precio">$75</span>
+                </div>
+                <div class="item" data-name="Mocha 16 oz" data-desc="Combinación perfecta de chocolate, espresso y leche.">
+                    <p>Mocha 16 oz</p>
+                    <span class="precio">$75</span>
+                </div>
+                <div class="item" data-name="Chocolate Caliente 16 oz" data-desc="Delicioso chocolate caliente, el consuelo perfecto para cualquier momento.">
+                    <p>Chocolate Caliente 16 oz</p>
+                    <span class="precio">$75</span>
+                </div>
+                <div class="item" data-name="Macchiato 16 oz" data-desc="Espresso 'manchado' con una pequeña cantidad de leche espumada.">
+                    <p>Macchiato 16 oz</p>
+                    <span class="precio">$75</span>
+                </div>
+                <div class="item" data-name="Mazapan Latte 16 oz" data-desc="Una bebida única y dulce con sabor a mazapán.">
+                    <p>Mazapan Latte 16 oz</p>
+                    <span class="precio">$75</span>
+                </div>
+            </div>
+            
+            <div class="sub-categoria">
+                <h4>Frías</h4>
+                <div class="item" data-name="Limonadas 12 oz" data-desc="Refrescante limonada natural, perfecta para el calor.">
+                    <p>Limonadas 12 oz</p>
+                    <span class="precio">$45</span>
+                </div>
+                <div class="item" data-name="Limonadas 16 oz" data-desc="Refrescante limonada natural, perfecta para el calor.">
+                    <p>Limonadas 16 oz</p>
+                    <span class="precio">$55</span>
+                </div>
+                <div class="item" data-name="Americano frio 12 oz" data-desc="Nuestro café americano, servido frío para refrescar.">
+                    <p>Americano frio 12 oz</p>
+                    <span class="precio">$45</span>
+                </div>
+                <div class="item" data-name="Cappuccino frio 12 oz" data-desc="Cappuccino helado, con espresso, leche fría y espuma.">
+                    <p>Cappuccino frio 12 oz</p>
+                    <span class="precio">$60</span>
+                </div>
+                <div class="item" data-name="Chocolate frio 12 oz" data-desc="Una versión fría y deliciosa de nuestro chocolate.">
+                    <p>Chocolate frio 12 oz</p>
+                    <span class="precio">$65</span>
+                </div>
+                <div class="item" data-name="Latte frio 12 oz" data-desc="Latte refrescante con un toque de espresso y leche fría.">
+                    <p>Latte frio 12 oz</p>
+                    <span class="precio">$60</span>
+                </div>
+                <div class="item" data-name="CB clasico 12 oz" data-desc="Cold brew clásico, café infusionado en frío para un sabor suave.">
+                    <p>CB clasico 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="CB Vainilla/Crema 12 oz" data-desc="Cold brew con un toque de vainilla y crema.">
+                    <p>CB Vainilla/Crema 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="CB Clasico/Crema 12 oz" data-desc="Cold brew clásico con un toque de crema.">
+                    <p>CB Clasico/Crema 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Americano Frio 16 oz" data-desc="Nuestro café americano, servido frío para refrescar.">
+                    <p>Americano Frio 16 oz</p>
+                    <span class="precio">$55</span>
+                </div>
+                <div class="item" data-name="Cappuccino frio 16 oz" data-desc="Cappuccino helado, con espresso, leche fría y espuma.">
+                    <p>Cappuccino frio 16 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Latte frio 16 oz" data-desc="Latte refrescante con un toque de espresso y leche fría.">
+                    <p>Latte frio 16 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Chocolate frio 16 oz" data-desc="Una versión fría y deliciosa de nuestro chocolate.">
+                    <p>Chocolate frio 16 oz</p>
+                    <span class="precio">$75</span>
+                </div>
+                <div class="item" data-name="CB Vainilla/Crema 16 oz" data-desc="Cold brew con un toque de vainilla y crema.">
+                    <p>CB Vainilla/Crema 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+                <div class="item" data-name="CB Clasico/Crema 16 oz" data-desc="Cold brew clásico con un toque de crema.">
+                    <p>CB Clasico/Crema 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+                <div class="item" data-name="CB Clasico 16 oz" data-desc="Cold brew clásico, café infusionado en frío para un sabor suave.">
+                    <p>CB Clasico 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+            </div>
+            
+            <div class="sub-categoria">
+                <h4>Frappes</h4>
+                <div class="item" data-name="Frappe Mango 12 oz" data-desc="Refrescante frappe de mango, dulce y tropical.">
+                    <p>Frappe Mango 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Frappe Mango 16 oz" data-desc="Refrescante frappe de mango, dulce y tropical.">
+                    <p>Frappe Mango 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+                <div class="item" data-name="Frappe Fresa 12 oz" data-desc="Delicioso frappe de fresa, una explosión de sabor frutal.">
+                    <p>Frappe Fresa 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Frappe Fresa 16 oz" data-desc="Delicioso frappe de fresa, una explosión de sabor frutal.">
+                    <p>Frappe Fresa 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+                <div class="item" data-name="Frappe Chocolate 12 oz" data-desc="El clásico frappe de chocolate, rico y cremoso.">
+                    <p>Frappe Chocolate 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Frappe Chocolate 16 oz" data-desc="El clásico frappe de chocolate, rico y cremoso.">
+                    <p>Frappe Chocolate 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+                <div class="item" data-name="Frappe Chai 12 oz" data-desc="Frappe de té chai, especiado y refrescante.">
+                    <p>Frappe Chai 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Frappe Chai 16 oz" data-desc="Frappe de té chai, especiado y refrescante.">
+                    <p>Frappe Chai 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+                <div class="item" data-name="Frappe Cookies 12 oz" data-desc="Frappe cremoso con trozos de galleta.">
+                    <p>Frappe Cookies 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Frappe Cookies 16 oz" data-desc="Frappe cremoso con trozos de galleta.">
+                    <p>Frappe Cookies 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+                <div class="item" data-name="Frappe Mocha 12 oz" data-desc="Frappe de chocolate y café, el dúo perfecto.">
+                    <p>Frappe Mocha 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Frappe Mocha 16 oz" data-desc="Frappe de chocolate y café, el dúo perfecto.">
+                    <p>Frappe Mocha 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+                <div class="item" data-name="Frappe Caramel 12 oz" data-desc="Frappe dulce de caramelo, un capricho delicioso.">
+                    <p>Frappe Caramel 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Frappe Caramel 16 oz" data-desc="Frappe dulce de caramelo, un capricho delicioso.">
+                    <p>Frappe Caramel 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+                <div class="item" data-name="Frappe Mazapan 12 oz" data-desc="Frappe exótico con el delicioso sabor del mazapán.">
+                    <p>Frappe Mazapan 12 oz</p>
+                    <span class="precio">$70</span>
+                </div>
+                <div class="item" data-name="Frappe Mazapan 16 oz" data-desc="Frappe exótico con el delicioso sabor del mazapán.">
+                    <p>Frappe Mazapan 16 oz</p>
+                    <span class="precio">$80</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="categoria slide-up" id="paquetes">
+            <div class="category-nav">
+                <a href="#reposteria" class="nav-btn">Repostería</a>
+                <a href="#bebidas" class="nav-btn">Bebidas</a>
+                <a href="#paquetes" class="nav-btn active">Paquetes</a>
+                <a href="#combos" class="nav-btn">Combos</a>
+            </div>
+            <h3>Paquetes</h3>
+            <div class="item" data-name="2 Roles clásicos" data-desc="Disfruta de dos de nuestros clásicos roles de canela, perfectos para compartir o darte un doble gusto.">
+                <p>2 Roles clásicos</p>
+                <span class="precio">$125</span>
+            </div>
+            <div class="item" data-name="4 Roles clásicos" data-desc="Cuatro roles clásicos, ideales para una reunión o para llevar a casa.">
+                <p>4 Roles clásicos</p>
+                <span class="precio">$250</span>
+            </div>
+            <div class="item" data-name="6 Roles clásicos" data-desc="Una caja con seis roles clásicos, la opción perfecta para cualquier evento.">
+                <p>6 Roles clásicos</p>
+                <span class="precio">$360</span>
+            </div>
+            <div class="item" data-name="2 Roles combinados" data-desc="Dos roles de tu elección, combina tus sabores favoritos.">
+                <p>2 Roles combinados</p>
+                <span class="precio">$150</span>
+            </div>
+            <div class="item" data-name="4 Roles combinados" data-desc="Cuatro roles para que combines a tu gusto.">
+                <p>4 Roles combinados</p>
+                <span class="precio">$290</span>
+            </div>
+            <div class="item" data-name="6 Roles combinados" data-desc="Una variedad de seis roles para complacer a todos.">
+                <p>6 Roles combinados</p>
+                <span class="precio">$430</span>
+            </div>
+            <div class="item" data-name="2 NEW YORK" data-desc="Dos de nuestras galletas estilo New York, grandes y llenas de sabor.">
+                <p>2 NEW YORK</p>
+                <span class="precio">$114</span>
+            </div>
+            <div class="item" data-name="4 NEW YORK" data-desc="Cuatro galletas New York, perfectas para un antojo grande.">
+                <p>4 NEW YORK</p>
+                <span class="precio">$216</span>
+            </div>
+            <div class="item" data-name="6 NEW YORK" data-desc="Una caja con seis galletas New York, ideales para compartir.">
+                <p>6 NEW YORK</p>
+                <span class="precio">$306</span>
+            </div>
+        </section>
+        
+        <section class="categoria slide-up" id="combos">
+            <div class="category-nav">
+                <a href="#reposteria" class="nav-btn">Repostería</a>
+                <a href="#bebidas" class="nav-btn">Bebidas</a>
+                <a href="#paquetes" class="nav-btn">Paquetes</a>
+                <a href="#combos" class="nav-btn active">Combos</a>
+            </div>
+            <h3>Combos</h3>
+            <div class="item" data-name="1 Rol Tradicional + Americano 12oz" data-desc="Un rol clásico de canela acompañado de un café americano de 12 oz. La combinación perfecta.">
+                <p>1 Rol Tradicional + Americano 12oz</p>
+                <span class="precio">$100</span>
+            </div>
+            <div class="item" data-name="1 Rol Tradicional + Capuccino 12oz" data-desc="Disfruta de un rol clásico con un cremoso cappuccino de 12 oz.">
+                <p>1 Rol Tradicional + Capuccino 12oz</p>
+                <span class="precio">$115</span>
+            </div>
+            <div class="item" data-name="1 Rol Salado + Americano/Limonada 12 oz" data-desc="Un rol salado con tu elección de café americano o limonada de 12 oz.">
+                <p>1 Rol Salado + Americano/Limonada 12 oz</p>
+                <span class="precio">$115</span>
+            </div>
+            <div class="item" data-name="2x1 Limonadas" data-desc="Aprovecha nuestra promoción de 2x1 en limonadas, ideal para compartir.">
+                <p>2x1 Limonadas</p>
+                <span class="precio">$45</span>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h4 id="modal-title">Nombre del Producto</h4>
+            <p id="modal-description">Descripción detallada del producto.</p>
+        </div>
+    </div>
+
+    <script>
+        // Lógica del modal
+        const items = document.querySelectorAll('.item');
+        const modal = document.getElementById('productModal');
+        const closeBtn = document.querySelector('.close-btn');
+        const modalTitle = document.getElementById('modal-title');
+        const modalDescription = document.getElementById('modal-description');
+
+        items.forEach(item => {
+            item.addEventListener('click', () => {
+                const name = item.dataset.name;
+                const desc = item.dataset.desc;
+
+                modalTitle.textContent = name;
+                modalDescription.textContent = desc;
+                modal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+
+        window.addEventListener('click', (event) => {
+            if (event.target == modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Lógica de navegación lateral activa
+        const sections = document.querySelectorAll('section.categoria');
+        const navLinks = document.querySelectorAll('.side-nav-btn');
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.5 // 50% de la sección visible
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                const navId = `nav-${entry.target.id}`;
+                const navBtn = document.getElementById(navId);
+
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => link.classList.remove('active'));
+                    if (navBtn) {
+                        navBtn.classList.add('active');
+                    }
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
